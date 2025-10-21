@@ -1,0 +1,211 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\controllers\\materiascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\controllers\\estudiantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\controllers\\estudiantescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\migrations\\202510210348093_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\migrations\\202510210348093_inicial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\models\\escueladbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\models\\escueladbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\models\\materia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|d:\\mis documentos\\desktop\\udla\\programaci\u00F3n 4\\taller s4\\gestionescolarmvc\\gestionescolarmvc\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51BAA467-8313-48E3-91D4-0C06F9EDC1CC}|GestionEscolarMVC\\GestionEscolarMVC.csproj|solutionrelative:gestionescolarmvc\\models\\estudiante.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "GestionEscolarMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T03:52:48.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "GestionEscolarMVC\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-21T03:52:11.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:51:47.476Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MateriasController.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\MateriasController.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Controllers\\MateriasController.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\MateriasController.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Controllers\\MateriasController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:50:56.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EstudiantesController.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\EstudiantesController.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Controllers\\EstudiantesController.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Controllers\\EstudiantesController.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Controllers\\EstudiantesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:50:33.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "202510210348093_Inicial.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Migrations\\202510210348093_Inicial.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Migrations\\202510210348093_Inicial.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Migrations\\202510210348093_Inicial.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Migrations\\202510210348093_Inicial.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:48:22.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Migrations\\Configuration.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:47:45.156Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EscuelaDbContext.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\EscuelaDbContext.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Models\\EscuelaDbContext.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\EscuelaDbContext.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Models\\EscuelaDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:46:38.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Materia.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\Materia.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Models\\Materia.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\Materia.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Models\\Materia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:45:19.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Estudiante.cs",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\Estudiante.cs",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Models\\Estudiante.cs",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Models\\Estudiante.cs",
+              "RelativeToolTip": "GestionEscolarMVC\\Models\\Estudiante.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T03:43:16.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Web.config",
+              "RelativeDocumentMoniker": "GestionEscolarMVC\\Web.config",
+              "ToolTip": "D:\\Mis Documentos\\Desktop\\UDLA\\Programaci\u00F3n 4\\Taller S4\\GestionEscolarMVC\\GestionEscolarMVC\\Web.config",
+              "RelativeToolTip": "GestionEscolarMVC\\Web.config",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAAEgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-10-21T03:39:37.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
